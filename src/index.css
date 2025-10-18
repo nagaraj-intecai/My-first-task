@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Oswald:wght@200..700&display=swap');
+
+
+@import "tailwindcss";
+
+
+
+@tailwind utilities;
+body {
+   
+   font-family: "Josefin Sans", sans-serif;
+}
