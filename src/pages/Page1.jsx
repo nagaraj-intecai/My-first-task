@@ -10,7 +10,7 @@ const Page1 = () => {
     <section className="bg-gradient-to-b from-blue-900 to-indigo-900 text-white py-20 px-6 md:px-16 relative overflow-hidden">
 
       <h1 className="text-3xl md:text-4xl font-bold text-center mb-16 leading-snug">
-        We optimize marketing for <br /> business continuity
+        We optimize marketing for <br /> business continuity .
       </h1>
 
       
